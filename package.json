@@ -1,7 +1,7 @@
 {
   "name": "jmfr-products-pack",
   "version": "0.0.1",
-  "description": "Mi librería de componentes React",
+  "description": "Mi librería de componentes React nueva versión",
   "main": "dist/index.cjs.js",
   "module": "dist/index.esm.js",
   "types": "dist/types/index.d.ts",
