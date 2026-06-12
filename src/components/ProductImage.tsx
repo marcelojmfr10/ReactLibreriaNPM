@@ -23,11 +23,14 @@ export const ProductImage = ({ img = "", className, style }: Props) => {
   }
 
   return (
-    <img
-      style={style}
-      src={imgToShow}
-      alt="Product"
-      className={`${styles.productImg} ${className}`}
-    />
+    <>
+      {/* <span>Imagen:</span> */}
+      <img
+        style={style}
+        src={imgToShow}
+        alt="Product"
+        className={`${styles.productImg} ${className}`}
+      />
+    </>
   );
 };
